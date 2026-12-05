@@ -1,98 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390" role="img" aria-labelledby="t d">
-<title id="t">Om Joshi's technology stack</title>
-<desc id="d">A dark futuristic developer dashboard with four vivid glass-like panels for languages, frontend, backend and data, and Web3 tools.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="360" viewBox="0 0 1100 360" role="img" aria-labelledby="title desc">
+<title id="title">A working toolkit</title>
+<desc id="desc">An editorial overview of Om Joshi's languages, frontend, backend and data, and development tools, using a charcoal and muted warm-accent palette.</desc>
 <defs>
- <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111a25"/><stop offset=".55" stop-color="#171d2a"/><stop offset="1" stop-color="#101820"/></linearGradient>
- <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
- <linearGradient id="lime" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d9f99d"/><stop offset="1" stop-color="#84cc16"/></linearGradient>
- <linearGradient id="orange" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fdba74"/><stop offset="1" stop-color="#f97316"/></linearGradient>
- <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c4b5fd"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
- <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#9fb4c8" opacity=".17"/></pattern>
- <style>
- .eyebrow{font:700 10px 'Segoe UI',Arial,sans-serif;letter-spacing:2px;fill:#8ea3b8}
- .heading{font:800 29px 'Segoe UI',Arial,sans-serif;letter-spacing:.5px;fill:#f5f7fb}
- .desc{font:12px 'Segoe UI',Arial,sans-serif;fill:#9eafc2}
- .card{fill:#1b2735;stroke:#35475a;stroke-width:1}
- .cat{font:700 11px 'Segoe UI',Arial,sans-serif;letter-spacing:1.5px}
- .num{font:800 28px 'Segoe UI',Arial,sans-serif;opacity:.18}
- .chip{fill:#263647;stroke:#3a5063;stroke-width:.8}
- .chipText{font:600 12px 'Segoe UI',Arial,sans-serif;fill:#e7eef6}
- .mini{font:10px 'Segoe UI',Arial,sans-serif;fill:#8ea3b8}
- </style>
+  <style>
+    .eyebrow{font:700 10px 'Segoe UI',Arial,sans-serif;letter-spacing:2px;fill:#a9a294}
+    .headline{font:700 30px Georgia,'Times New Roman',serif;fill:#f5f2eb}
+    .intro{font:13px 'Segoe UI',Arial,sans-serif;fill:#c2bcaf}
+    .index{font:700 10px 'Segoe UI',Arial,sans-serif;letter-spacing:1.5px;fill:#b8ad9a}
+    .category{font:700 15px Georgia,'Times New Roman',serif;fill:#f5f2eb}
+    .items{font:13px 'Segoe UI',Arial,sans-serif;fill:#d9d3c8}
+    .note{font:10px 'Segoe UI',Arial,sans-serif;letter-spacing:1.2px;fill:#a9a294}
+  </style>
 </defs>
-<rect width="1100" height="390" rx="22" fill="url(#bg)"/>
-<rect width="1100" height="390" rx="22" fill="url(#dots)"/>
-<circle cx="1020" cy="42" r="105" fill="#38bdf8" opacity=".045"/>
-<circle cx="80" cy="360" r="130" fill="#8b5cf6" opacity=".05"/>
-<g transform="translate(34 28)">
- <text class="eyebrow" x="0" y="10">OM JOSHI  /  DEVELOPER TOOLKIT</text>
- <text class="heading" x="0" y="49">TOOLS OF THE TRADE<span fill="#67e8f9">.</span></text>
- <text class="desc" x="1" y="71">A growing stack, shaped by curiosity and hands-on building.</text>
- <g transform="translate(835 8)">
-  <rect width="195" height="48" rx="12" fill="#1b2b37" stroke="#385267"/>
-  <circle cx="18" cy="17" r="4" fill="#a3e635"><animate attributeName="opacity" values="1;.35;1" dur="2.2s" repeatCount="indefinite"/></circle>
-  <text x="31" y="20" font-family="Segoe UI,Arial" font-size="10" font-weight="700" letter-spacing="1.2" fill="#c7d7e6">CURRENT MODE</text>
-  <text x="18" y="37" font-family="Segoe UI,Arial" font-size="12" font-weight="600" fill="#f1f5f9">LEARN  /  BUILD  /  REPEAT</text>
- </g>
+<rect width="1100" height="360" rx="18" fill="#242622"/>
+<path d="M28 20H1072" stroke="#55564d" stroke-width="1"/>
+<g transform="translate(48 48)">
+  <text class="eyebrow" x="0" y="0">OM JOSHI  /  TECHNOLOGY NOTES</text>
+  <text class="headline" x="0" y="43">A toolkit in progress.</text>
+  <text class="intro" x="0" y="68">Technologies explored through coursework, experiments and collaborative builds.</text>
+  <path d="M0 94H1004" stroke="#55564d" stroke-width="1"/>
+  <g transform="translate(0 122)">
+    <text class="index" x="0" y="0">01  /  FOUNDATIONS</text>
+    <text class="category" x="0" y="31">Languages</text>
+    <text class="items" x="0" y="59">C · C++ · Python</text>
+    <text class="items" x="0" y="81">JavaScript · TypeScript</text>
+    <path d="M0 101H220" stroke="#d58a62" stroke-width="3"/>
+  </g>
+  <path d="M250 112V256" stroke="#55564d"/>
+  <g transform="translate(280 122)">
+    <text class="index" x="0" y="0">02  /  INTERFACE</text>
+    <text class="category" x="0" y="31">Frontend</text>
+    <text class="items" x="0" y="59">HTML · CSS · React</text>
+    <text class="items" x="0" y="81">Tailwind CSS</text>
+    <path d="M0 101H220" stroke="#e1c879" stroke-width="3"/>
+  </g>
+  <path d="M530 112V256" stroke="#55564d"/>
+  <g transform="translate(560 122)">
+    <text class="index" x="0" y="0">03  /  APPLICATIONS</text>
+    <text class="category" x="0" y="31">Backend &amp; data</text>
+    <text class="items" x="0" y="59">Node.js · Express · Fastify</text>
+    <text class="items" x="0" y="81">MongoDB · Firebase</text>
+    <path d="M0 101H220" stroke="#9cab8e" stroke-width="3"/>
+  </g>
+  <path d="M810 112V256" stroke="#55564d"/>
+  <g transform="translate(840 122)">
+    <text class="index" x="0" y="0">04  /  ECOSYSTEM</text>
+    <text class="category" x="0" y="31">Tools &amp; Web3</text>
+    <text class="items" x="0" y="59">Git · GitHub · Docker</text>
+    <text class="items" x="0" y="81">Stellar · Soroban</text>
+    <path d="M0 101H164" stroke="#d4a5a0" stroke-width="3"/>
+  </g>
+  <path d="M0 278H1004" stroke="#55564d"/>
+  <text class="note" x="0" y="302">LEARN BY DOING  ·  BUILD WITH INTENTION  ·  KEEP EXPLORING</text>
+  <text class="note" x="1004" y="302" text-anchor="end">ALWAYS EVOLVING</text>
 </g>
-<!-- asymmetric toolkit panels -->
-<g>
- <rect class="card" x="34" y="126" width="250" height="218" rx="16"/>
- <rect x="34" y="126" width="250" height="4" rx="2" fill="url(#cyan)"/>
- <text class="num" x="252" y="164" text-anchor="end" fill="#67e8f9">01</text>
- <text class="cat" x="54" y="158" fill="#67e8f9">LANGUAGES</text>
- <g transform="translate(54 183)">
-  <rect class="chip" width="70" height="35" rx="8"/><text class="chipText" x="35" y="22" text-anchor="middle">C</text>
-  <rect class="chip" x="80" width="82" height="35" rx="8"/><text class="chipText" x="121" y="22" text-anchor="middle">C++</text>
-  <rect class="chip" x="0" y="45" width="105" height="35" rx="8"/><text class="chipText" x="52" y="67" text-anchor="middle">Python</text>
-  <rect class="chip" x="115" y="45" width="115" height="35" rx="8"/><text class="chipText" x="172" y="67" text-anchor="middle">JavaScript</text>
-  <rect class="chip" x="0" y="90" width="125" height="35" rx="8"/><text class="chipText" x="62" y="112" text-anchor="middle">TypeScript</text>
- </g>
- <text class="mini" x="54" y="328">LOGIC · SYNTAX · STRUCTURE</text>
-</g>
-<g>
- <rect class="card" x="300" y="126" width="250" height="218" rx="16"/>
- <rect x="300" y="126" width="250" height="4" rx="2" fill="url(#lime)"/>
- <text class="num" x="518" y="164" text-anchor="end" fill="#a3e635">02</text>
- <text class="cat" x="320" y="158" fill="#bef264">FRONTEND</text>
- <g transform="translate(320 183)">
-  <rect class="chip" width="100" height="35" rx="8"/><text class="chipText" x="50" y="22" text-anchor="middle">React</text>
-  <rect class="chip" x="110" width="100" height="35" rx="8"/><text class="chipText" x="160" y="22" text-anchor="middle">HTML</text>
-  <rect class="chip" y="45" width="100" height="35" rx="8"/><text class="chipText" x="50" y="67" text-anchor="middle">CSS</text>
-  <rect class="chip" x="110" y="45" width="120" height="35" rx="8"/><text class="chipText" x="170" y="67" text-anchor="middle">Tailwind CSS</text>
- </g>
- <g transform="translate(320 300)" fill="none" stroke="#a3e635" stroke-width="1.5" opacity=".8"><path d="M0 8H210"/><path d="M0 14H135" opacity=".4"/><circle cx="210" cy="8" r="3" fill="#a3e635"/></g>
- <text class="mini" x="320" y="328">COMPONENTS · INTERACTION · UI</text>
-</g>
-<g>
- <rect class="card" x="566" y="126" width="250" height="218" rx="16"/>
- <rect x="566" y="126" width="250" height="4" rx="2" fill="url(#orange)"/>
- <text class="num" x="784" y="164" text-anchor="end" fill="#fb923c">03</text>
- <text class="cat" x="586" y="158" fill="#fdba74">BACKEND &amp; DATA</text>
- <g transform="translate(586 183)">
-  <rect class="chip" width="105" height="35" rx="8"/><text class="chipText" x="52" y="22" text-anchor="middle">Node.js</text>
-  <rect class="chip" x="115" width="110" height="35" rx="8"/><text class="chipText" x="170" y="22" text-anchor="middle">Express</text>
-  <rect class="chip" y="45" width="110" height="35" rx="8"/><text class="chipText" x="55" y="67" text-anchor="middle">MongoDB</text>
-  <rect class="chip" x="120" y="45" width="105" height="35" rx="8"/><text class="chipText" x="172" y="67" text-anchor="middle">Firebase</text>
- </g>
- <g transform="translate(586 294)" stroke="#fb923c" fill="none" stroke-width="1.4" opacity=".75"><path d="M0 5H225M0 12H160M0 19H190"/></g>
- <text class="mini" x="586" y="328">APIs · SERVICES · PERSISTENCE</text>
-</g>
-<g>
- <rect class="card" x="832" y="126" width="234" height="218" rx="16"/>
- <rect x="832" y="126" width="234" height="4" rx="2" fill="url(#violet)"/>
- <text class="num" x="1034" y="164" text-anchor="end" fill="#c4b5fd">04</text>
- <text class="cat" x="852" y="158" fill="#c4b5fd">TOOLS &amp; WEB3</text>
- <g transform="translate(852 183)">
-  <rect class="chip" width="90" height="35" rx="8"/><text class="chipText" x="45" y="22" text-anchor="middle">Git</text>
-  <rect class="chip" x="100" width="100" height="35" rx="8"/><text class="chipText" x="150" y="22" text-anchor="middle">GitHub</text>
-  <rect class="chip" y="45" width="100" height="35" rx="8"/><text class="chipText" x="50" y="67" text-anchor="middle">Stellar</text>
-  <rect class="chip" x="110" y="45" width="90" height="35" rx="8"/><text class="chipText" x="155" y="67" text-anchor="middle">Soroban</text>
- </g>
- <g transform="translate(852 293)">
-  <circle cx="7" cy="7" r="5" fill="#a78bfa"/><circle cx="24" cy="7" r="5" fill="#67e8f9"/><circle cx="41" cy="7" r="5" fill="#a3e635"/><path d="M53 7H200" stroke="#64748b" stroke-width="1.5" stroke-dasharray="3 5"/>
- </g>
- <text class="mini" x="852" y="328">VERSION CONTROL · BLOCKCHAIN</text>
-</g>
-<text x="1065" y="372" text-anchor="end" font-family="Segoe UI,Arial" font-size="9" letter-spacing="1.3" fill="#71859a">A WORK IN PROGRESS — ALWAYS LEARNING</text>
 </svg>
