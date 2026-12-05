@@ -110,8 +110,6 @@ A concept for converting RGB imagery into depth information and a 3D terrain exp
 ### GSoC Org Finder
 Contributed to this existing project through **Nexus Spring of Code (NSoC)** by selecting tasks from the programme's work list and working on contributions.
 
-- [Repository](https://github.com/search?q=GSoC+Org+Finder&type=repositories)
-
 I have also participated in:
 - **GirlScript Summer of Code 2026** — programme participation and contributions.
 - **Nexus Spring of Code 2026** — programme participant.
