@@ -238,15 +238,6 @@ Taking part in DevOps activities, with a focus on CI/CD practices, deployment wo
   </picture>
 </p>
 
-### Contribution snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/output/github-contribution-grid-snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake">
-  </picture>
-</p>
-
 ### Contribution city
 
 <sub>A 3D city-style view of your GitHub contribution history, refreshed automatically.</sub>
