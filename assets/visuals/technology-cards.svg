@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+<title id="title">Technology stack</title>
+<desc id="desc">Custom technology cards grouped into languages, frontend, backend and data, and tools and ecosystems.</desc>
+<defs>
+  <style>
+    .heading{font:600 12px 'Segoe UI',Arial,sans-serif;letter-spacing:2px;fill:#9b927f}
+    .card{fill:#f5f2eb;stroke:#ded8cc;stroke-width:1}
+    .name{font:600 14px 'Segoe UI',Arial,sans-serif;fill:#282a27}
+    .mark{font:700 11px 'Segoe UI',Arial,sans-serif;fill:#fff;text-anchor:middle}
+    @media(prefers-color-scheme:dark){
+      .card{fill:#1c1d1b;stroke:#393a35}
+      .name{fill:#eee9df}
+      .heading{fill:#b4a98f}
+    }
+  </style>
+</defs>
+<rect width="960" height="520" rx="18" fill="transparent"/>
+<text class="heading" x="8" y="25">01 / LANGUAGES</text>
+<g transform="translate(0 42)">
+  <g transform="translate(0 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#586c9b"/><text class="mark" x="29" y="34">C</text><text class="name" x="57" y="35">C</text></g>
+  <g transform="translate(192 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#526a9e"/><text class="mark" x="29" y="34">C++</text><text class="name" x="57" y="35">C++</text></g>
+  <g transform="translate(384 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#477ca5"/><text class="mark" x="29" y="34">Py</text><text class="name" x="57" y="35">Python</text></g>
+  <g transform="translate(576 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#b49a43"/><text class="mark" x="29" y="34">JS</text><text class="name" x="57" y="35">JavaScript</text></g>
+  <g transform="translate(768 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#477b9b"/><text class="mark" x="29" y="34">TS</text><text class="name" x="57" y="35">TypeScript</text></g>
+</g>
+<text class="heading" x="8" y="145">02 / FRONTEND</text>
+<g transform="translate(0 162)">
+  <g transform="translate(0 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#c87945"/><text class="mark" x="29" y="34">5</text><text class="name" x="57" y="35">HTML</text></g>
+  <g transform="translate(192 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#577eae"/><text class="mark" x="29" y="34">3</text><text class="name" x="57" y="35">CSS</text></g>
+  <g transform="translate(384 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#548e9a"/><text class="mark" x="29" y="34">R</text><text class="name" x="57" y="35">React</text></g>
+  <g transform="translate(576 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#578f9c"/><text class="mark" x="29" y="34">TW</text><text class="name" x="57" y="35">Tailwind CSS</text></g>
+</g>
+<text class="heading" x="8" y="265">03 / BACKEND &amp; DATA</text>
+<g transform="translate(0 282)">
+  <g transform="translate(0 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#718c61"/><text class="mark" x="29" y="34">N</text><text class="name" x="57" y="35">Node.js</text></g>
+  <g transform="translate(192 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#6e8464"/><text class="mark" x="29" y="34">Ex</text><text class="name" x="57" y="35">Express.js</text></g>
+  <g transform="translate(384 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#77766d"/><text class="mark" x="29" y="34">F</text><text class="name" x="57" y="35">Fastify</text></g>
+  <g transform="translate(576 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#4c8b77"/><text class="mark" x="29" y="34">M</text><text class="name" x="57" y="35">MongoDB</text></g>
+  <g transform="translate(768 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#bd9b43"/><text class="mark" x="29" y="34">Fb</text><text class="name" x="57" y="35">Firebase</text></g>
+</g>
+<text class="heading" x="8" y="385">04 / TOOLS &amp; ECOSYSTEMS</text>
+<g transform="translate(0 402)">
+  <g transform="translate(0 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#77766d"/><text class="mark" x="29" y="34">Git</text><text class="name" x="57" y="35">Git</text></g>
+  <g transform="translate(192 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#30332f"/><text class="mark" x="29" y="34">GH</text><text class="name" x="57" y="35">GitHub</text></g>
+  <g transform="translate(384 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#668d9a"/><text class="mark" x="29" y="34">D</text><text class="name" x="57" y="35">Docker</text></g>
+  <g transform="translate(576 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#77766d"/><text class="mark" x="29" y="34">S</text><text class="name" x="57" y="35">Stellar</text></g>
+  <g transform="translate(768 0)"><rect class="card" width="178" height="58" rx="11"/><rect x="12" y="12" width="34" height="34" rx="9" fill="#77766d"/><text class="mark" x="29" y="34">So</text><text class="name" x="57" y="35">Soroban</text></g>
+</g>
+<text x="8" y="495" font-family="Segoe UI,Arial,sans-serif" font-size="11" fill="#9b927f">A working toolkit, built through projects, experiments and collaboration.</text>
+</svg>
