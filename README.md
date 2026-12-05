@@ -252,30 +252,30 @@ I value curiosity, independent thinking, and being open to perspectives differen
 <table>
   <tr>
     <td align="center" width="25%">
-      <a href="https://github.com/omjoshi-2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/github.svg" width="140" alt="GitHub"></a>
+      <a href="https://github.com/omjoshi-2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/github.svg" width="155" alt="GitHub"></a>
     </td>
     <td align="center" width="25%">
-      <a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/linkedin-footer.svg" width="140" alt="LinkedIn"></a>
+      <a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/linkedin-footer.svg" width="155" alt="LinkedIn"></a>
     </td>
     <td align="center" width="25%">
-      <a href="https://portfolio2307.vercel.app/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio-footer.svg" width="140" alt="Portfolio"></a>
+      <a href="https://portfolio2307.vercel.app/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio-footer.svg" width="155" alt="Portfolio"></a>
     </td>
     <td align="center" width="25%">
-      <a href="https://x.com/omjoshi_2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/x.svg" width="140" alt="X"></a>
+      <a href="https://x.com/omjoshi_2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/x.svg" width="155" alt="X"></a>
     </td>
   </tr>
   <tr>
     <td align="center" width="25%">
-      <a href="https://www.instagram.com/0m.a.joshi/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/instagram.svg" width="140" alt="Instagram"></a>
+      <a href="https://www.instagram.com/0m.a.joshi/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/instagram.svg" width="155" alt="Instagram"></a>
     </td>
     <td align="center" width="25%">
-      <a href="https://g.dev/omjoshi2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/google-developer.svg" width="140" alt="Google Developer profile"></a>
+      <a href="https://g.dev/omjoshi2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/google-developer.svg" width="155" alt="Google Developer profile"></a>
     </td>
     <td align="center" width="25%">
-      <a href="https://www.credly.com/users/om-joshi2623"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/credly.svg" width="140" alt="Credly"></a>
+      <a href="https://www.credly.com/users/om-joshi2623"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/credly.svg" width="155" alt="Credly"></a>
     </td>
     <td align="center" width="25%">
-      <a href="mailto:omjoshi2307@gmail.com"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/email.svg" width="140" alt="Email"></a>
+      <a href="mailto:omjoshi2307@gmail.com"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/email.svg" width="155" alt="Email"></a>
     </td>
   </tr>
 </table>
