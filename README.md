@@ -79,8 +79,11 @@ I enjoy understanding how things work, exploring different domains, and turning 
   </picture>
 </a>
 
-**Jal-Sanchaee-Navachar**  
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-team-lead.svg" alt="Team Lead — AISSMS Techathon 3.0">
+**Jal-Sanchaee-Navachar**
+
+<p>
+  <img  src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-team-lead.svg" alt="Team Lead — AISSMS Techathon 3.0">
+</p>
 
 A water-conservation and smart irrigation planning web application.
 
@@ -96,8 +99,11 @@ A water-conservation and smart irrigation planning web application.
   </picture>
 </a>
 
-**SureD**  
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sured-role.svg" alt="Collaborative contributor — 21-Day Builder Sprint">
+**SureD**
+
+<p>
+  <img  src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sured-role.svg" alt="Collaborative contributor — 21-Day Builder Sprint">
+</p>
 
 A blockchain-based rental security-deposit escrow concept built around transparent tenant–landlord workflows.
 
@@ -114,10 +120,13 @@ A blockchain-based rental security-deposit escrow concept built around transpare
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
 
-**CivicLoop**  
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-anveshana.svg" alt="Anveshana 2026–27">
+**CivicLoop**
+
+<p>
+  <img  src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-anveshana.svg" alt="Anveshana 2026–27">
+</p>
 
 A civic issue-reporting concept focused on making public complaints easier to submit, track, and follow up.
 
@@ -126,10 +135,13 @@ A civic issue-reporting concept focused on making public complaints easier to su
 [Explore repository](https://github.com/omjoshi-2307/CivicLoop)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%" valign="top" align="left">
 
-**DepthWizard**  
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sih.svg" alt="Smart India Hackathon 2026">
+**DepthWizard**
+
+<p>
+  <img  src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sih.svg" alt="Smart India Hackathon 2026">
+</p>
 
 A concept for converting RGB imagery into depth information and a 3D terrain experience.
 
