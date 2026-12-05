@@ -197,14 +197,14 @@ Taking part in DevOps activities, with a focus on CI/CD practices, deployment wo
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=omjoshi-2307&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=omjoshi-2307&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=default">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=omjoshi-2307&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=default" alt="GitHub statistics">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg">
+    <img height="175" src="./profile/stats-light.svg" alt="GitHub statistics">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=omjoshi-2307&layout=compact&hide_border=true&langs_count=8&theme=github_dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=omjoshi-2307&layout=compact&hide_border=true&langs_count=8&theme=default">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omjoshi-2307&layout=compact&hide_border=true&langs_count=8&theme=default" alt="Most-used languages">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg">
+    <img height="175" src="./profile/top-langs-light.svg" alt="Most-used languages">
   </picture>
 </p>
 
