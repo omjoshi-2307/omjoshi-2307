@@ -55,6 +55,24 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
+      - name: Apply Adaptive Editorial styling
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          accent = "#D6A45D"
+          for path in Path("profile").glob("*.svg"):
+              svg = path.read_text()
+              width = 300 if "top-langs" in path.name else 467
+              svg = svg.replace('rx="4.5"', 'rx="10"')
+              svg = svg.replace('stroke-opacity="0"', 'stroke-opacity="1"')
+              svg = svg.replace('.progress-background { fill: #ddd; }', '.progress-background { fill: #343630; }')
+              bg_end = svg.find('/>', svg.find('data-testid="card-bg"'))
+              if bg_end >= 0 and 'stroke="#D6A45D"' not in svg:
+                  line = f'\\n        <path d="M 12 1.5 H {58 if width == 300 else 78}" stroke="{accent}" stroke-width="3" stroke-linecap="round" />'
+                  svg = svg[:bg_end + 2] + line + svg[bg_end + 2:]
+              path.write_text(svg)
+          PY
+
       - name: Commit generated cards
         run: |
           git config user.name "github-actions[bot]"
