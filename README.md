@@ -150,35 +150,32 @@ Contributed to this existing project through **Nexus Spring of Code (NSoC)** by 
 
 ## 05 / Recognition
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-google-cloud.svg" alt="Google Cloud Study Jams 2025">
-  <br/><sub>Certificate of Excellence</sub>
-</p>
+<sub>Selected achievements and participation highlights.</sub>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sih-recognition.svg" alt="SIH 2026 — Team SochX Horizon">
-  <br/><sub>Team SochX Horizon</sub>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-anveshana-recognition.svg" alt="Anveshana 2026–27 — CivicLoop Team Lead">
-  <br/><sub>CivicLoop · Team Lead</sub>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-ai4sdg.svg" alt="AI4SDG 2026 — Certificate of Participation">
-  <br/><sub>Certificate of Participation</sub>
-</p>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-google-cloud.svg" alt="Google Cloud Study Jams 2025">
+      <br/><sub>Certificate of Excellence</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sih-recognition.svg" alt="SIH 2026 — Team SochX Horizon">
+      <br/><sub>Team SochX Horizon</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-anveshana-recognition.svg" alt="Anveshana 2026–27 — CivicLoop Team Lead">
+      <br/><sub>CivicLoop · Team Lead</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-ai4sdg.svg" alt="AI4SDG 2026 — Certificate of Participation">
+      <br/><sub>Certificate of Participation</sub>
+    </td>
+  </tr>
+</table>
 
 Also participated in **Adobe University Hackathon** and an **AWS Student Builder learning session**.
-
----
-
-### Developer workspace
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/terminal.svg" width="100%" alt="Animated terminal-style developer workspace">
-</p>
 
 ## 06 / Community
 
