@@ -52,7 +52,7 @@ I enjoy understanding how things work, exploring different domains, and turning 
 <sub>Tools and technologies I've worked with — grouped by where I use them.</sub>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/technology-cards.svg" width="100%" alt="Technology stack displayed as custom cards across languages, frontend, backend and data, and tools and ecosystems">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/technology-cards.svg" width="100%" alt="Technology stack: languages, frontend, backend and data, tools and ecosystems" />
 </p>
 
 ---
