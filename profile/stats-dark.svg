@@ -114,13 +114,15 @@
           class="card-bg"
           x="0.5"
           y="0.5"
-          rx="4.5"
+          rx="10"
           height="99%"
           stroke="#343630"
           width="466"
           fill="#171816"
-          stroke-opacity="0"
+          stroke-opacity="1"
         />
+        <path d="M 12 1.5 H 78" stroke="#D6A45D" stroke-width="3" stroke-linecap="round" />
+
 
         
       <g
