@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="390" viewBox="0 0 1100 390" role="img" aria-labelledby="t d">
+<title id="t">Om Joshi terminal workspace</title><desc id="d">A terminal-style developer workspace with a typed profile configuration.</desc>
+<rect width="1100" height="390" rx="22" fill="#17191c"/><rect x="1" y="1" width="1098" height="388" rx="21" fill="none" stroke="#59645d"/><path d="M1 56H1099" stroke="#59645d"/><circle cx="32" cy="28" r="7" fill="#d97845"/><circle cx="57" cy="28" r="7" fill="#d6b95f"/><circle cx="82" cy="28" r="7" fill="#718a70"/><text x="550" y="33" text-anchor="middle" fill="#aeb8ad" font-family="monospace" font-size="14">om-joshi — profile.ts</text>
+<g font-family="monospace" font-size="19"><text x="48" y="104" fill="#718a70">const</text><text x="112" y="104" fill="#e8bd83">developer</text><text x="225" y="104" fill="#e8e4db">= {</text>
+<text x="82" y="147" fill="#d97845">name:</text><text x="165" y="147" fill="#e8e4db">"Om Arun Joshi",</text>
+<text x="82" y="190" fill="#d97845">education:</text><text x="205" y="190" fill="#e8e4db">"B.Tech Information Technology",</text>
+<text x="82" y="233" fill="#d97845">mindset:</text><text x="180" y="233" fill="#e8e4db">["curious", "open-minded", "experimental"],</text>
+<text x="82" y="276" fill="#d97845">approach:</text><text x="190" y="276" fill="#e8e4db">"learn → build → reflect → repeat",</text>
+<text x="48" y="319" fill="#718a70">};</text>
+<text x="48" y="360" fill="#aeb8ad">$</text><text x="76" y="360" fill="#e8bd83">_</text><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></g></svg>
