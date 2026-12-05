@@ -52,12 +52,7 @@ I enjoy understanding how things work, exploring different domains, and turning 
 <sub>Tools and technologies I've worked with — grouped by where I use them.</sub>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,js,ts,html,css,react,tailwind,nodejs,express,mongodb,firebase,git,github,docker&perline=8" alt="Technology icons">
-</p>
-<p align="center">
-  <img src="https://img.shields.io/badge/Fastify-202020?style=flat-square&logo=fastify&logoColor=white" alt="Fastify">
-  <img src="https://img.shields.io/badge/Stellar-171717?style=flat-square&logo=stellar&logoColor=white" alt="Stellar">
-  <img src="https://img.shields.io/badge/Soroban-171717?style=flat-square&logo=stellar&logoColor=white" alt="Soroban">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/technology-cards.svg" width="100%" alt="Technology stack displayed as custom cards across languages, frontend, backend and data, and tools and ecosystems">
 </p>
 
 ---
