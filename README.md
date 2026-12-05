@@ -80,7 +80,7 @@ I enjoy understanding how things work, exploring different domains, and turning 
 </a>
 
 **Jal-Sanchaee-Navachar**  
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/team-lead.svg" width="230" alt="Team Lead — AISSMS Techathon 3.0">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-team-lead.svg" alt="Team Lead — AISSMS Techathon 3.0">
 
 A water-conservation and smart irrigation planning web application.
 
@@ -97,7 +97,7 @@ A water-conservation and smart irrigation planning web application.
 </a>
 
 **SureD**  
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/sured-role.svg" width="260" alt="Collaborative contributor — 21-Day Builder Sprint">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sured-role.svg" alt="Collaborative contributor — 21-Day Builder Sprint">
 
 A blockchain-based rental security-deposit escrow concept built around transparent tenant–landlord workflows.
 
@@ -117,7 +117,7 @@ A blockchain-based rental security-deposit escrow concept built around transpare
 <td width="50%" valign="top">
 
 **CivicLoop**  
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/anveshana.svg" width="190" alt="Anveshana 2026–27">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-anveshana.svg" alt="Anveshana 2026–27">
 
 A civic issue-reporting concept focused on making public complaints easier to submit, track, and follow up.
 
@@ -129,7 +129,7 @@ A civic issue-reporting concept focused on making public complaints easier to su
 <td width="50%" valign="top">
 
 **DepthWizard**  
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/sih.svg" width="230" alt="Smart India Hackathon 2026">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sih.svg" alt="Smart India Hackathon 2026">
 
 A concept for converting RGB imagery into depth information and a 3D terrain experience.
 
@@ -150,8 +150,8 @@ Contributed to this existing project through **Nexus Spring of Code (NSoC)** by 
 
 **Programme participation**
 
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/gssoc.svg" width="240" alt="GirlScript Summer of Code 2026">
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/nsoc.svg" width="220" alt="Nexus Spring of Code 2026">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-gssoc.svg" alt="GirlScript Summer of Code 2026">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-nsoc.svg" alt="Nexus Spring of Code 2026">
 
 ---
 
@@ -160,19 +160,19 @@ Contributed to this existing project through **Nexus Spring of Code (NSoC)** by 
 <table>
 <tr>
 <td align="center" width="25%">
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/google-cloud.svg" width="100%" alt="Google Cloud Study Jams 2025">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-google-cloud.svg" alt="Google Cloud Study Jams 2025">
 <br/><sub>Certificate of Excellence</sub>
 </td>
 <td align="center" width="25%">
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/sih-recognition.svg" width="100%" alt="SIH 2026 — Team SochX Horizon">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sih-recognition.svg" alt="SIH 2026 — Team SochX Horizon">
 <br/><sub>Team SochX Horizon</sub>
 </td>
 <td align="center" width="25%">
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/anveshana-recognition.svg" width="100%" alt="Anveshana 2026–27 — CivicLoop Team Lead">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-anveshana-recognition.svg" alt="Anveshana 2026–27 — CivicLoop Team Lead">
 <br/><sub>CivicLoop · Team Lead</sub>
 </td>
 <td align="center" width="25%">
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/ai4sdg.svg" width="100%" alt="AI4SDG 2026 — Certificate of Participation">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-ai4sdg.svg" alt="AI4SDG 2026 — Certificate of Participation">
 <br/><sub>Certificate of Participation</sub>
 </td>
 </tr>
@@ -190,19 +190,11 @@ Also participated in **Adobe University Hackathon** and an **AWS Student Builder
 
 ## 06 / Community
 
-<table>
-<tr>
-<td width="12%" align="center">
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/owasp.svg" width="100%" alt="OWASP — community member">
-</td>
-<td>
 **OWASP NMIET Student Chapter**  
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-owasp.svg" alt="OWASP — community member">  
 DevOps Team Member · October 2026 – Present
 
 Taking part in DevOps activities, with a focus on CI/CD practices, deployment workflows, and infrastructure fundamentals.
-</td>
-</tr>
-</table>
 
 ---
 
