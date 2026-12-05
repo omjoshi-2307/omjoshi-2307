@@ -214,11 +214,6 @@ Taking part in DevOps activities, with a focus on CI/CD practices, deployment wo
   <img src="./profile/trophy.svg" width="100%" alt="GitHub profile trophies, generated from public GitHub activity">
 </p>
 
-<p align="center">
-  <a href="https://github.com/omjoshi-2307">
-    <sub>View GitHub-issued profile achievements on my GitHub profile ↗</sub>
-  </a>
-</p>
 
 <p align="center">
   <picture>
