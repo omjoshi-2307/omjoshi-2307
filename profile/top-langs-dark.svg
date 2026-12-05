@@ -103,9 +103,7 @@
           width="299"
           fill="#171816"
           stroke-opacity="1"
-        />
-        <path d="M 12 1.5 H 58" stroke="#D6A45D" stroke-width="3" stroke-linecap="round" />
-
+        />\n        <path d="M 12 1.5 H 58" stroke="#D6A45D" stroke-width="3" stroke-linecap="round" />
 
         
       <g
