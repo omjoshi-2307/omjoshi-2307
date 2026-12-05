@@ -62,6 +62,18 @@ I enjoy understanding how things work, exploring different domains, and turning 
 
 ---
 
+### The way I build
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/build-loop.svg" width="100%" alt="Question, explore, build, reflect — my learning loop">
+</p>
+
+### Technology constellation
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/tech-constellation.svg" width="100%" alt="Animated constellation of technologies I work with">
+</p>
+
 ## 02 / Selected work
 
 <sub>Collaborative builds and contributions. The role labels reflect my actual involvement.</sub>
@@ -173,6 +185,12 @@ Also participated in **Adobe University Hackathon** and an **AWS Student Builder
 
 ---
 
+### Developer workspace
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/terminal.svg" width="100%" alt="Animated terminal-style developer workspace">
+</p>
+
 ## 06 / Community
 
 <table>
@@ -190,6 +208,12 @@ Taking part in DevOps activities, with a focus on CI/CD practices, deployment wo
 </table>
 
 ---
+
+### Recognition at a glance
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/recognition-strip.svg" width="100%" alt="Recognition and participation highlights">
+</p>
 
 ## 07 / GitHub dashboard
 
@@ -211,6 +235,15 @@ Taking part in DevOps activities, with a focus on CI/CD practices, deployment wo
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=omjoshi-2307&hide_border=true&theme=github-dark-blue">
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=omjoshi-2307&hide_border=true&theme=default">
     <img src="https://streak-stats.demolab.com?user=omjoshi-2307&hide_border=true&theme=default" alt="Contribution streak">
+  </picture>
+</p>
+
+### Contribution snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/output/github-contribution-grid-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/output/github-contribution-grid-snake.svg" width="100%" alt="Animated GitHub contribution snake">
   </picture>
 </p>
 
