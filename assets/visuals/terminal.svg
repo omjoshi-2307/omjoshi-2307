@@ -7,4 +7,4 @@
 <text x="82" y="233" fill="#d97845">mindset:</text><text x="180" y="233" fill="#e8e4db">["curious", "open-minded", "experimental"],</text>
 <text x="82" y="276" fill="#d97845">approach:</text><text x="190" y="276" fill="#e8e4db">"learn → build → reflect → repeat",</text>
 <text x="48" y="319" fill="#718a70">};</text>
-<text x="48" y="360" fill="#aeb8ad">$</text><text x="76" y="360" fill="#e8bd83">_</text><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></g></svg>
+<text x="48" y="360" fill="#aeb8ad">$</text><text x="76" y="360" fill="#e8bd83">_<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></text></g></svg>
