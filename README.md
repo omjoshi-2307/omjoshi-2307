@@ -193,7 +193,17 @@ Taking part in DevOps activities, with a focus on CI/CD practices, deployment wo
   <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/recognition-strip.svg" width="100%" alt="Recognition and participation highlights">
 </p>
 
-## 07 / GitHub dashboard
+## 07 / GitHub activity
+
+<sub>A snapshot of achievements, coding activity, language usage, and contribution history.</sub>
+
+### Trophies & achievements
+
+<p align="center">
+  <img src="./profile/trophy.svg" width="100%" alt="GitHub profile trophies, generated from public GitHub activity">
+</p>
+
+### Activity overview
 
 <p align="center">
   <picture>
@@ -204,28 +214,23 @@ Taking part in DevOps activities, with a focus on CI/CD practices, deployment wo
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg">
-    <img height="175" src="./profile/top-langs-light.svg" alt="Most-used languages">
+    <img height="175" src="./profile/top-langs-light.svg" alt="Most-used programming languages">
   </picture>
 </p>
 
-### GitHub trophies & achievements
-
-<p align="center">
-  <img src="./profile/trophy.svg" width="100%" alt="GitHub profile trophies, generated from public GitHub activity">
-</p>
-
+### Contribution consistency
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=omjoshi-2307&hide_border=true&theme=github-dark-blue">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=omjoshi-2307&hide_border=true&theme=default">
-    <img src="https://streak-stats.demolab.com?user=omjoshi-2307&hide_border=true&theme=default" alt="Contribution streak">
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=omjoshi-2307&hide_border=true&background=171816&ring=D6A45D&fire=D6A45D&currStreakLabel=F2EBDD&sideLabels=C8C2B6&dates=C8C2B6&sideNums=F2EBDD&currStreakNum=F2EBDD&stroke=343630">
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=omjoshi-2307&hide_border=true&background=F5F1E8&ring=9A6A32&fire=9A6A32&currStreakLabel=292820&sideLabels=625F55&dates=625F55&sideNums=292820&currStreakNum=292820&stroke=DDD6C8">
+    <img src="https://streak-stats.demolab.com?user=omjoshi-2307&hide_border=true&background=F5F1E8&ring=9A6A32&fire=9A6A32&currStreakLabel=292820&sideLabels=625F55&dates=625F55&sideNums=292820&currStreakNum=292820&stroke=DDD6C8" alt="GitHub contribution streak">
   </picture>
 </p>
 
 ### Contribution city
 
-<sub>A 3D city-style view of your GitHub contribution history, refreshed automatically.</sub>
+<sub>A 3D city-style view of GitHub contribution history, refreshed automatically.</sub>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D GitHub contribution city">
