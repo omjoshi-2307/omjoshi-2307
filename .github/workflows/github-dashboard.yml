@@ -55,6 +55,12 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
+      - name: Generate GitHub profile trophies
+        uses: soulteary/github-profile-trophy-action@v1
+        with:
+          options: username=${{ github.repository_owner }}&theme=gruvbox&column=4&row=2&margin-w=12&margin-h=12&no-frame=true
+          path: profile/trophy.svg
+
       - name: Apply Adaptive Editorial styling
         run: |
           python - <<'PY'
