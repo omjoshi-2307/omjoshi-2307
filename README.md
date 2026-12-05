@@ -19,31 +19,21 @@
 
 <br/>
 
-<table>
-<tr>
-<td width="58%" valign="top">
-
 ### A little about me
 
 I'm an **Information Technology undergraduate at NMIET, Pune**, exploring the evolving landscape of technology through hands-on experimentation, collaborative projects, and continuous learning.
 
 I enjoy understanding how things work, exploring different domains, and turning curiosity into practical experience. I value independent thinking, thoughtful collaboration, and learning from perspectives different from my own.
 
-</td>
-<td width="42%" valign="middle" align="center">
-
-<img src="https://github.com/omjoshi-2307.png" width="170" alt="Om Joshi's GitHub avatar">
-
-**OM JOSHI**  
-<sub>Builder · Learner · Explorer</sub>
-
-<br/><br/>
-
-<sub>GitHub profile · Open to exploration and collaboration</sub>
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://github.com/omjoshi-2307.png" width="140" alt="Om Joshi's GitHub avatar">
+  <br/>
+  <strong>OM JOSHI</strong>
+  <br/>
+  <sub>Builder · Learner · Explorer</sub>
+  <br/>
+  <sub>GitHub profile · Open to exploration and collaboration</sub>
+</p>
 
 ---
 
@@ -118,14 +108,10 @@ A blockchain-based rental security-deposit escrow concept built around transpare
 
 <sub>Ideas submitted with teams through student innovation programmes — not presented as completed applications.</sub>
 
-<table>
-<tr>
-<td width="50%" valign="top" align="left">
-
 **CivicLoop**
 
 <p>
-  <img  src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-anveshana.svg" alt="Anveshana 2026–27">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-anveshana.svg" alt="Anveshana 2026–27">
 </p>
 
 A civic issue-reporting concept focused on making public complaints easier to submit, track, and follow up.
@@ -134,13 +120,12 @@ A civic issue-reporting concept focused on making public complaints easier to su
 
 [Explore repository](https://github.com/omjoshi-2307/CivicLoop)
 
-</td>
-<td width="50%" valign="top" align="left">
+<br/>
 
 **DepthWizard**
 
 <p>
-  <img  src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sih.svg" alt="Smart India Hackathon 2026">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sih.svg" alt="Smart India Hackathon 2026">
 </p>
 
 A concept for converting RGB imagery into depth information and a 3D terrain experience.
@@ -148,10 +133,6 @@ A concept for converting RGB imagery into depth information and a 3D terrain exp
 **Team:** SochX Horizon · **PS:** PS26175
 
 [SIH portal](https://sih.gov.in/)
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -169,26 +150,25 @@ Contributed to this existing project through **Nexus Spring of Code (NSoC)** by 
 
 ## 05 / Recognition
 
-<table>
-<tr>
-<td align="center" width="25%">
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-google-cloud.svg" alt="Google Cloud Study Jams 2025">
-<br/><sub>Certificate of Excellence</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sih-recognition.svg" alt="SIH 2026 — Team SochX Horizon">
-<br/><sub>Team SochX Horizon</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-anveshana-recognition.svg" alt="Anveshana 2026–27 — CivicLoop Team Lead">
-<br/><sub>CivicLoop · Team Lead</sub>
-</td>
-<td align="center" width="25%">
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-ai4sdg.svg" alt="AI4SDG 2026 — Certificate of Participation">
-<br/><sub>Certificate of Participation</sub>
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-google-cloud.svg" alt="Google Cloud Study Jams 2025">
+  <br/><sub>Certificate of Excellence</sub>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-sih-recognition.svg" alt="SIH 2026 — Team SochX Horizon">
+  <br/><sub>Team SochX Horizon</sub>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-anveshana-recognition.svg" alt="Anveshana 2026–27 — CivicLoop Team Lead">
+  <br/><sub>CivicLoop · Team Lead</sub>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-ai4sdg.svg" alt="AI4SDG 2026 — Certificate of Participation">
+  <br/><sub>Certificate of Participation</sub>
+</p>
 
 Also participated in **Adobe University Hackathon** and an **AWS Student Builder learning session**.
 
@@ -261,36 +241,23 @@ I value curiosity, independent thinking, and being open to perspectives differen
 
 <br/>
 
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://github.com/omjoshi-2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/github.svg" width="155" alt="GitHub"></a>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/linkedin-footer.svg" width="155" alt="LinkedIn"></a>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://portfolio2307.vercel.app/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio-footer.svg" width="155" alt="Portfolio"></a>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://x.com/omjoshi_2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/x.svg" width="155" alt="X"></a>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://www.instagram.com/0m.a.joshi/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/instagram.svg" width="155" alt="Instagram"></a>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://g.dev/omjoshi2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/google-developer.svg" width="155" alt="Google Developer profile"></a>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://www.credly.com/users/om-joshi2623"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/credly.svg" width="155" alt="Credly"></a>
-    </td>
-    <td align="center" width="25%">
-      <a href="mailto:omjoshi2307@gmail.com"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/email.svg" width="155" alt="Email"></a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/omjoshi-2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/github.svg" width="155" alt="GitHub"></a>
+  <br/>
+  <a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/linkedin-footer.svg" width="155" alt="LinkedIn"></a>
+  <br/>
+  <a href="https://portfolio2307.vercel.app/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio-footer.svg" width="155" alt="Portfolio"></a>
+  <br/>
+  <a href="https://x.com/omjoshi_2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/x.svg" width="155" alt="X"></a>
+  <br/>
+  <a href="https://www.instagram.com/0m.a.joshi/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/instagram.svg" width="155" alt="Instagram"></a>
+  <br/>
+  <a href="https://g.dev/omjoshi2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/google-developer.svg" width="155" alt="Google Developer profile"></a>
+  <br/>
+  <a href="https://www.credly.com/users/om-joshi2623"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/credly.svg" width="155" alt="Credly"></a>
+  <br/>
+  <a href="mailto:omjoshi2307@gmail.com"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/email.svg" width="155" alt="Email"></a>
+</p>
 
 <br/>
 
