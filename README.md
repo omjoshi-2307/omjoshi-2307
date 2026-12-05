@@ -12,9 +12,9 @@
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=500&size=16&duration=2800&pause=850&color=8B806B&center=true&vCenter=true&width=620&lines=Exploring+technology%2C+one+question+at+a+time;Learning+by+building+and+collaborating;Turning+curiosity+into+practical+experience" alt="Animated introduction">
   <br/>
-  <a href="https://portfolio2307.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit-718A70?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="mailto:omjoshi2307@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Get_in_touch-D97845?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://img.shields.io/badge/LINKEDIN-Connect-4776A8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://portfolio2307.vercel.app/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio.svg" width="170" alt="Portfolio — visit my work"></a>
+  <a href="mailto:omjoshi2307@gmail.com"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/email.svg" width="170" alt="Email — get in touch"></a>
+  <a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/linkedin.svg" width="170" alt="LinkedIn — connect"></a>
 </div>
 
 <br/>
@@ -39,7 +39,7 @@ I enjoy understanding how things work, exploring different domains, and turning 
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=omjoshi-2307&style=for-the-badge&color=8a947f&label=PROFILE+VIEWS" alt="Profile views">
+<sub>GitHub profile · Open to exploration and collaboration</sub>
 
 </td>
 </tr>
@@ -79,7 +79,8 @@ I enjoy understanding how things work, exploring different domains, and turning 
   </picture>
 </a>
 
-**Jal-Sanchaee-Navachar** · <img src="https://img.shields.io/badge/TEAM_LEAD-AISSMS_Techathon_3.0-718A70?style=flat-square" alt="Team Lead at AISSMS Techathon 3.0">
+**Jal-Sanchaee-Navachar**  
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/team-lead.svg" width="230" alt="Team Lead — AISSMS Techathon 3.0">
 
 A water-conservation and smart irrigation planning web application.
 
@@ -95,7 +96,8 @@ A water-conservation and smart irrigation planning web application.
   </picture>
 </a>
 
-**SureD** · <img src="https://img.shields.io/badge/COLLABORATIVE_CONTRIBUTOR-21_Day_Builder_Sprint-D97845?style=flat-square" alt="Collaborative contributor">
+**SureD**  
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/sured-role.svg" width="260" alt="Collaborative contributor — 21-Day Builder Sprint">
 
 A blockchain-based rental security-deposit escrow concept built around transparent tenant–landlord workflows.
 
@@ -115,7 +117,7 @@ A blockchain-based rental security-deposit escrow concept built around transpare
 <td width="50%" valign="top">
 
 **CivicLoop**  
-<img src="https://img.shields.io/badge/ANVESHANA-2026--27-BB8C72?style=flat-square" alt="Anveshana 2026–27">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/anveshana.svg" width="190" alt="Anveshana 2026–27">
 
 A civic issue-reporting concept focused on making public complaints easier to submit, track, and follow up.
 
@@ -127,7 +129,7 @@ A civic issue-reporting concept focused on making public complaints easier to su
 <td width="50%" valign="top">
 
 **DepthWizard**  
-<img src="https://img.shields.io/badge/SMART_INDIA_HACKATHON-2026-718A70?style=flat-square" alt="Smart India Hackathon 2026">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/sih.svg" width="230" alt="Smart India Hackathon 2026">
 
 A concept for converting RGB imagery into depth information and a 3D terrain experience.
 
@@ -148,8 +150,8 @@ Contributed to this existing project through **Nexus Spring of Code (NSoC)** by 
 
 **Programme participation**
 
-<img src="https://img.shields.io/badge/GirlScript_Summer_of_Code-2026-D97845?style=flat-square" alt="GirlScript Summer of Code 2026">
-<img src="https://img.shields.io/badge/Nexus_Spring_of_Code-2026-718A70?style=flat-square" alt="Nexus Spring of Code 2026">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/gssoc.svg" width="240" alt="GirlScript Summer of Code 2026">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/nsoc.svg" width="220" alt="Nexus Spring of Code 2026">
 
 ---
 
@@ -158,19 +160,19 @@ Contributed to this existing project through **Nexus Spring of Code (NSoC)** by 
 <table>
 <tr>
 <td align="center" width="25%">
-<img src="https://img.shields.io/badge/GOOGLE_CLOUD-Study_Jams_2025-4776A8?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud Study Jams 2025">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/google-cloud.svg" width="100%" alt="Google Cloud Study Jams 2025">
 <br/><sub>Certificate of Excellence</sub>
 </td>
 <td align="center" width="25%">
-<img src="https://img.shields.io/badge/SIH-2026-718A70?style=for-the-badge" alt="Smart India Hackathon 2026">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/sih-recognition.svg" width="100%" alt="SIH 2026 — Team SochX Horizon">
 <br/><sub>Team SochX Horizon</sub>
 </td>
 <td align="center" width="25%">
-<img src="https://img.shields.io/badge/ANVESHANA-2026--27-BB8C72?style=for-the-badge" alt="Anveshana 2026–27">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/anveshana-recognition.svg" width="100%" alt="Anveshana 2026–27 — CivicLoop Team Lead">
 <br/><sub>CivicLoop · Team Lead</sub>
 </td>
 <td align="center" width="25%">
-<img src="https://img.shields.io/badge/AI4SDG-2026-D6B95F?style=for-the-badge" alt="Innovate 4 Impact AI4SDG 2026">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/ai4sdg.svg" width="100%" alt="AI4SDG 2026 — Certificate of Participation">
 <br/><sub>Certificate of Participation</sub>
 </td>
 </tr>
@@ -191,7 +193,7 @@ Also participated in **Adobe University Hackathon** and an **AWS Student Builder
 <table>
 <tr>
 <td width="12%" align="center">
-<img src="https://img.shields.io/badge/OWASP-202020?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP">
+<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/owasp.svg" width="100%" alt="OWASP — community member">
 </td>
 <td>
 **OWASP NMIET Student Chapter**  
@@ -255,13 +257,13 @@ I value curiosity, independent thinking, and being open to perspectives differen
 
 <br/>
 
-<a href="https://github.com/omjoshi-2307"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="https://portfolio2307.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-718A70?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-<a href="https://x.com/omjoshi_2307"><img src="https://img.shields.io/badge/X-222222?style=for-the-badge&logo=x&logoColor=white" alt="X"></a>
-<a href="https://www.instagram.com/0m.a.joshi/"><img src="https://img.shields.io/badge/Instagram-BB8C72?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://g.dev/omjoshi2307"><img src="https://img.shields.io/badge/Google_Developer-4776A8?style=for-the-badge&logo=google&logoColor=white" alt="Google Developer Profile"></a>
-<a href="https://www.credly.com/users/om-joshi2623"><img src="https://img.shields.io/badge/Credly-D6B95F?style=for-the-badge&logo=credly&logoColor=white" alt="Credly"></a>
+<a href="https://github.com/omjoshi-2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/github.svg" width="130" alt="GitHub — view profile"></a>
+<a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/linkedin-footer.svg" width="130" alt="LinkedIn profile"></a>
+<a href="https://portfolio2307.vercel.app/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio-footer.svg" width="130" alt="Portfolio website"></a>
+<a href="https://x.com/omjoshi_2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/x.svg" width="130" alt="X — follow"></a>
+<a href="https://www.instagram.com/0m.a.joshi/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/instagram.svg" width="130" alt="Instagram — follow"></a>
+<a href="https://g.dev/omjoshi2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/google-developer.svg" width="150" alt="Google Developer profile"></a>
+<a href="https://www.credly.com/users/om-joshi2623"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/credly.svg" width="130" alt="Credly credentials"></a>
 
 <a href="mailto:omjoshi2307@gmail.com">omjoshi2307@gmail.com</a>
 
