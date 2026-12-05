@@ -60,6 +60,7 @@ jobs:
         with:
           options: username=${{ github.repository_owner }}&theme=gruvbox&column=4&row=2&margin-w=12&margin-h=12&no-frame=true
           path: profile/trophy.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
       - name: Apply Adaptive Editorial styling
         run: |
