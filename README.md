@@ -63,10 +63,10 @@ I enjoy understanding how things work, exploring different domains, and turning 
   <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/build-loop.svg" width="100%" alt="Question, explore, build, reflect — my learning loop">
 </p>
 
-### Technology constellation
+### A working toolkit
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/tech-constellation.svg" width="100%" alt="Animated constellation of technologies I work with">
+  <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/tech-constellation.svg" width="100%" alt="Editorial overview of the technologies I work with, grouped by languages, frontend, backend and data, and tools and Web3">
 </p>
 
 ## 02 / Selected work
