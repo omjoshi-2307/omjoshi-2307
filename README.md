@@ -42,7 +42,7 @@ I enjoy understanding how things work, exploring different domains, and turning 
 <sub>Tools and technologies I've worked with — grouped by where I use them.</sub>
 
 <p align="center">
-  <img src="./assets/visuals/technology-cards.svg" width="100%" alt="Technology stack: languages, frontend, backend and data, tools and ecosystems" />
+  <img src="./assets/visuals/technology-cards.svg" width="98%" alt="Technology stack: languages, frontend, backend and data, tools and ecosystems" />
 </p>
 
 ---
