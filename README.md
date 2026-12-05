@@ -249,15 +249,38 @@ I value curiosity, independent thinking, and being open to perspectives differen
 
 <br/>
 
-<a href="https://github.com/omjoshi-2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/github.svg" width="130" alt="GitHub — view profile"></a>
-<a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/linkedin-footer.svg" width="130" alt="LinkedIn profile"></a>
-<a href="https://portfolio2307.vercel.app/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio-footer.svg" width="130" alt="Portfolio website"></a>
-<a href="https://x.com/omjoshi_2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/x.svg" width="130" alt="X — follow"></a>
-<a href="https://www.instagram.com/0m.a.joshi/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/instagram.svg" width="130" alt="Instagram — follow"></a>
-<a href="https://g.dev/omjoshi2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/google-developer.svg" width="150" alt="Google Developer profile"></a>
-<a href="https://www.credly.com/users/om-joshi2623"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/credly.svg" width="130" alt="Credly credentials"></a>
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://github.com/omjoshi-2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/github.svg" width="112" alt="GitHub"></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/linkedin-footer.svg" width="112" alt="LinkedIn"></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://portfolio2307.vercel.app/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio-footer.svg" width="112" alt="Portfolio"></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://x.com/omjoshi_2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/x.svg" width="112" alt="X"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="25%">
+      <a href="https://www.instagram.com/0m.a.joshi/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/instagram.svg" width="112" alt="Instagram"></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://g.dev/omjoshi2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/google-developer.svg" width="112" alt="Google Developer profile"></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="https://www.credly.com/users/om-joshi2623"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/credly.svg" width="112" alt="Credly"></a>
+    </td>
+    <td align="center" width="25%">
+      <a href="mailto:omjoshi2307@gmail.com"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/email.svg" width="112" alt="Email"></a>
+    </td>
+  </tr>
+</table>
 
-<a href="mailto:omjoshi2307@gmail.com">omjoshi2307@gmail.com</a>
+<br/>
 
 <sub>Thanks for stopping by · Keep exploring.</sub>
 
