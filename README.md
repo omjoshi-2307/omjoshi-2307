@@ -12,7 +12,7 @@
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=DM+Mono&weight=500&size=16&duration=2800&pause=850&color=8B806B&center=true&vCenter=true&width=620&lines=Exploring+technology%2C+one+question+at+a+time;Learning+by+building+and+collaborating;Turning+curiosity+into+practical+experience" alt="Animated introduction">
   <br/>
-  <a href="https://portfolio2307.vercel.app/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio.svg" width="170" alt="Portfolio — visit my work"></a>
+  <a href="https://om.runs-on.dev/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio.svg" width="170" alt="Portfolio — visit my work"></a>
   <a href="mailto:omjoshi2307@gmail.com"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/email.svg" width="170" alt="Email — get in touch"></a>
   <a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/linkedin.svg" width="170" alt="LinkedIn — connect"></a>
 </div>
@@ -254,7 +254,7 @@ I value curiosity, independent thinking, and being open to perspectives differen
   <tr>
     <td align="center"><a href="https://github.com/omjoshi-2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/github.svg" width="155" alt="GitHub"></a></td>
     <td align="center"><a href="https://www.linkedin.com/in/0m-joshi2307/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/linkedin-footer.svg" width="155" alt="LinkedIn"></a></td>
-    <td align="center"><a href="https://portfolio2307.vercel.app/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio-footer.svg" width="155" alt="Portfolio"></a></td>
+    <td align="center"><a href="https://om.runs-on.dev/"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/portfolio-footer.svg" width="155" alt="Portfolio"></a></td>
     <td align="center"><a href="https://x.com/omjoshi_2307"><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/x.svg" width="155" alt="X"></a></td>
   </tr>
   <tr>
