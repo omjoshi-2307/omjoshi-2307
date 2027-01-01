@@ -85,15 +85,7 @@ A water-conservation and smart irrigation planning web application.
 
 <br/>
 
-<a href="https://github.com/omjoshi-2307/AssetLoop">
-  <picture>
-    <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/projects/assetloop.svg" width="100%" alt="AssetLoop — circular reuse and recovery of business assets">
-  </picture>
-</a>
-
 **AssetLoop**
-
-<p><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-team-lead.svg" alt="Product builder"></p>
 
 A platform concept for helping startups, SMEs, and educational institutions recover, list, rent, buy, and reuse business assets during closure, relocation, or restructuring.
 
