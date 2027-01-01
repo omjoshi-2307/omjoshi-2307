@@ -21,9 +21,11 @@
 
 ### A little about me
 
-I'm an **Information Technology undergraduate at NMIET, Pune**, exploring the evolving landscape of technology through hands-on experimentation, collaborative projects, and continuous learning.
+I'm a **Second-Year B.Tech Information Technology student at PCET's Nutan Maharashtra Institute of Engineering and Technology (NMIET), Pune**, expected to graduate in 2029.
 
-I enjoy understanding how things work, exploring different domains, and turning curiosity into practical experience. I value independent thinking, thoughtful collaboration, and learning from perspectives different from my own.
+I'm exploring software engineering through hands-on projects, hackathons, open-source contributions, and everyday experimentation. I enjoy moving between frontend engineering, backend systems, AI-assisted development, cloud, DevOps, and cybersecurity — learning by building rather than claiming mastery too early.
+
+My current direction is simple: keep exploring, strengthen engineering fundamentals, collaborate with curious people, and turn ideas into useful, well-built software.
 
 <p align="center">
   <img src="https://github.com/omjoshi-2307.png" width="140" alt="Om Joshi's GitHub avatar">
@@ -39,7 +41,7 @@ I enjoy understanding how things work, exploring different domains, and turning 
 
 ## 01 / Technology palette
 
-<sub>Tools and technologies I've worked with — grouped by where I use them.</sub>
+<sub>A practical, evolving toolkit across programming, product engineering, data, cloud, and developer workflows.</sub>
 
 <p align="center">
   <img src="./assets/visuals/technology-cards.svg" width="98%" alt="Technology stack: languages, frontend, backend and data, tools and ecosystems" />
@@ -61,7 +63,7 @@ I enjoy understanding how things work, exploring different domains, and turning 
 
 ## 02 / Selected work
 
-<sub>Collaborative builds and contributions. The role labels reflect my actual involvement.</sub>
+<sub>Selected projects from hackathons, collaborative builds, and ongoing product experimentation. Roles are stated as actually held.</sub>
 
 <a href="https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar">
   <picture>
@@ -83,6 +85,25 @@ A water-conservation and smart irrigation planning web application.
 
 <br/>
 
+<a href="https://github.com/omjoshi-2307/AssetLoop">
+  <picture>
+    <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/projects/assetloop.svg" width="100%" alt="AssetLoop — circular reuse and recovery of business assets">
+  </picture>
+</a>
+
+**AssetLoop**
+
+<p><img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-team-lead.svg" alt="Product builder"></p>
+
+A platform concept for helping startups, SMEs, and educational institutions recover, list, rent, buy, and reuse business assets during closure, relocation, or restructuring.
+
+- Worked across UI/UX, frontend, backend workflows, and Supabase integration.
+- Exploring organization verification, inventory availability, and a consistent transaction lifecycle.
+- **Stack:** React · TypeScript · Supabase · PostgreSQL
+- [Repository](https://github.com/omjoshi-2307/AssetLoop) · [Live prototype](https://assetloop-platform.vercel.app/)
+
+<br/>
+
 <a href="https://github.com/Khushal-93/SureD">
   <picture>
     <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/projects/sured.svg" width="100%" alt="SureD — rental deposit escrow collaboration">
@@ -98,15 +119,15 @@ A water-conservation and smart irrigation planning web application.
 A blockchain-based rental security-deposit escrow concept built around transparent tenant–landlord workflows.
 
 - Contributed to frontend development, tenant and landlord workflows, wallet integration, and transaction-status interfaces.
-- Collaborative project with Khushal and Prachi.
+- Team project led by Khushal; contributing as a team member through the 21-Day Stellar Builder Sprint.
 - **Stack:** React · TypeScript · Tailwind CSS · Stellar · Soroban · Freighter
 - [Repository](https://github.com/Khushal-93/SureD)
 
 ---
 
-## 03 / Competition concepts
+## 03 / Hackathons & innovation
 
-<sub>Ideas submitted with teams through student innovation programmes — not presented as completed applications.</sub>
+<sub>Collaborative problem-solving, prototypes, and concepts developed through student innovation programmes.</sub>
 
 **CivicLoop**
 
@@ -134,17 +155,30 @@ A concept for converting RGB imagery into depth information and a 3D terrain exp
 
 [SIH portal](https://sih.gov.in/)
 
+<br/>
+
+**Adobe University Hackathon**
+
+Participated as **Team Lead**, collaborating with Swapnil and Harsh on a hackathon build.
+
+<br/>
+
+**INNOVATE 4 IMPACT — AI4SDG 2026**
+
+Participated as a **Team Member** with Khushal (Team Lead) and Prachi, exploring an AI-for-sustainable-development problem.
+
 ---
 
 ## 04 / Open source & community programmes
 
 **GSoC Org Finder**  
-Contributed to this existing project through **Nexus Spring of Code (NSoC)** by selecting tasks from the programme's work list and working on contributions.
+Contributed to an existing open-source project through **Nexus Spring of Code (NSoC)**, working on selected tasks from the programme's contribution list.
 
-**Programme participation**
+**What I'm building towards in 2027**
 
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-gssoc.svg" alt="GirlScript Summer of Code 2026">
-<img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-nsoc.svg" alt="Nexus Spring of Code 2026">
+- Becoming a stronger open-source contributor through consistent, meaningful contributions.
+- Improving code review, testing, documentation, and collaborative Git workflows.
+- Preparing for Google Summer of Code 2027 by learning how established projects work and how to contribute responsibly.
 
 ---
 
@@ -183,7 +217,21 @@ Also participated in **Adobe University Hackathon** and an **AWS Student Builder
 <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-owasp.svg" alt="OWASP — community member">  
 DevOps Team Member · October 2026 – Present
 
-Taking part in DevOps activities, with a focus on CI/CD practices, deployment workflows, and infrastructure fundamentals.
+Learning and contributing within the chapter's DevOps team, with an interest in CI/CD, deployment workflows, automation, and infrastructure fundamentals.
+
+---
+
+## 07 / Exploring in 2027
+
+<sub>Areas I'm actively learning through projects, practice, and experimentation — not a claim of expertise.</sub>
+
+- **Frontend engineering:** JavaScript/TypeScript, React, Next.js, accessibility, responsive interfaces, and frontend architecture.
+- **AI engineering:** AI-assisted development, agentic workflows, retrieval-augmented generation (RAG), and prompt engineering.
+- **Backend & systems:** API design, databases, authentication, security fundamentals, and system design.
+- **Cloud & DevOps:** Docker, CI/CD, deployment, observability, and cloud fundamentals.
+- **Open source:** improving collaboration habits, testing, code review, and contribution quality.
+
+I'm keeping my path open across software development, AI engineering, DevOps, and cybersecurity while building stronger fundamentals.
 
 ---
 
@@ -193,7 +241,7 @@ Taking part in DevOps activities, with a focus on CI/CD practices, deployment wo
   <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/visuals/recognition-strip.svg" width="100%" alt="Recognition and participation highlights">
 </p>
 
-## 07 / GitHub activity
+## 08 / GitHub activity
 
 <sub>A snapshot of achievements, coding activity, language usage, and contribution history.</sub>
 
@@ -238,9 +286,9 @@ Taking part in DevOps activities, with a focus on CI/CD practices, deployment wo
 
 ---
 
-## 08 / Beyond the code
+## 09 / Beyond the code
 
-I value curiosity, independent thinking, and being open to perspectives different from my own. Engineering gives me room to explore, question assumptions, learn from people, and discover how ideas can become useful experiences.
+I value curiosity, independent thinking, and being open to perspectives different from my own. Engineering gives me room to explore, question assumptions, learn from people, and discover how ideas can become useful experiences. In 2027, I'm focused on enjoying the engineering journey, learning something new every day, and building with intention.
 
 <div align="center">
 
