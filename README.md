@@ -23,7 +23,7 @@
 
 I'm a **Second-Year B.Tech Information Technology student at PCET's Nutan Maharashtra Institute of Engineering and Technology (NMIET), Pune**, expected to graduate in 2029.
 
-I'm exploring software engineering through hands-on projects, hackathons, open-source contributions, and everyday experimentation. I enjoy moving between frontend engineering, backend systems, AI-assisted development, cloud, DevOps, and cybersecurity — learning by building rather than claiming mastery too early.
+I'm exploring software engineering through hands-on projects, hackathons, open-source contributions, and everyday experimentation. The profile uses a consistent visual system: editorial serif display headings, clean sans-serif supporting text, monospaced labels, and a restrained charcoal, ivory, sage, terracotta, and brass palette. I enjoy moving between frontend engineering, backend systems, AI-assisted development, cloud, DevOps, and cybersecurity — learning by building rather than claiming mastery too early.
 
 My current direction is simple: keep exploring, strengthen engineering fundamentals, collaborate with curious people, and turn ideas into useful, well-built software.
 
@@ -40,6 +40,9 @@ My current direction is simple: keep exploring, strengthen engineering fundament
 ---
 
 ## 01 / Technology palette
+
+<p align="center"><img src="./assets/visuals/section-divider.svg" width="100%" alt="" /></p>
+
 
 <sub>A practical, evolving toolkit across programming, product engineering, data, cloud, and developer workflows.</sub>
 
@@ -63,6 +66,9 @@ My current direction is simple: keep exploring, strengthen engineering fundament
 
 ## 02 / Selected work
 
+<p align="center"><img src="./assets/visuals/section-divider.svg" width="100%" alt="" /></p>
+
+
 <sub>Selected projects from hackathons, collaborative builds, and ongoing product experimentation. Roles are stated as actually held.</sub>
 
 <a href="https://github.com/omjoshi-2307/Jal-Sanchaee-Navachar">
@@ -85,6 +91,8 @@ A water-conservation and smart irrigation planning web application.
 
 <br/>
 
+<a href="https://github.com/omjoshi-2307/AssetLoop"><img src="./assets/projects/assetloop.svg" width="100%" alt="AssetLoop — circular asset reuse and B2B asset marketplace"></a>
+
 **AssetLoop**
 
 A B2B-oriented asset-utilization platform that helps organizations discover underused equipment and coordinate requests, partial fulfilment, and rental bookings.
@@ -99,6 +107,8 @@ A B2B-oriented asset-utilization platform that helps organizations discover unde
 <br/>
 
 <br/>
+
+<a href="https://github.com/omjoshi-2307/Dev"><img src="./assets/projects/dev-assistant.svg" width="100%" alt="DEV — personal AI assistant with cloud and local model routing"></a>
 
 **DEV — Personal AI assistant**
 
@@ -133,7 +143,12 @@ A blockchain-based rental security-deposit escrow concept built around transpare
 
 ## 03 / Hackathons & innovation
 
+<p align="center"><img src="./assets/visuals/section-divider.svg" width="100%" alt="" /></p>
+
+
 <sub>Collaborative problem-solving, prototypes, and concepts developed through student innovation programmes.</sub>
+
+<a href="https://github.com/omjoshi-2307/CivicLoop"><img src="./assets/projects/civicloop.svg" width="100%" alt="CivicLoop — civic grievance tracking and public accountability"></a>
 
 **CivicLoop**
 
@@ -148,6 +163,8 @@ A civic grievance platform concept for complaint tracking, duplicate-issue clust
 [Explore repository](https://github.com/omjoshi-2307/CivicLoop) · [Latest open documentation PR](https://github.com/omjoshi-2307/CivicLoop/pull/9)
 
 <br/>
+
+<a href="https://github.com/omjoshi-2307/DepthWizard"><img src="./assets/projects/depthwizard.svg" width="100%" alt="DepthWizard — RGB depth estimation and 3D terrain concept"></a>
 
 **DepthWizard**
 
@@ -177,6 +194,9 @@ Participated as a **Team Member** with Khushal (Team Lead) and Prachi, exploring
 
 ## 04 / Open source & community programmes
 
+<p align="center"><img src="./assets/visuals/section-divider.svg" width="100%" alt="" /></p>
+
+
 **GSoC Org Finder**  
 Contributed to an existing open-source project through **Nexus Spring of Code (NSoC)**, working on selected tasks from the programme's contribution list.
 
@@ -186,6 +206,9 @@ I also maintain and contribute to focused engineering work across [DEV](https://
 ---
 
 ## 05 / Recognition
+
+<p align="center"><img src="./assets/visuals/section-divider.svg" width="100%" alt="" /></p>
+
 
 <sub>Selected achievements and participation highlights.</sub>
 
@@ -216,6 +239,9 @@ Also participated in **Adobe University Hackathon** and an **AWS Student Builder
 
 ## 06 / Community
 
+<p align="center"><img src="./assets/visuals/section-divider.svg" width="100%" alt="" /></p>
+
+
 **OWASP NMIET Student Chapter**  
 <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-owasp.svg" alt="OWASP — community member">  
 DevOps Team Member · October 2026 – Present
@@ -225,6 +251,9 @@ Learning and contributing within the chapter's DevOps team, with an interest in 
 ---
 
 ## 07 / Current learning focus
+
+<p align="center"><img src="./assets/visuals/section-divider.svg" width="100%" alt="" /></p>
+
 
 <sub>Areas I'm actively learning through projects, practice, and experimentation — not a claim of expertise.</sub>
 
@@ -245,6 +274,9 @@ I'm keeping my path open across software development, AI engineering, DevOps, an
 </p>
 
 ## 08 / GitHub activity
+
+<p align="center"><img src="./assets/visuals/section-divider.svg" width="100%" alt="" /></p>
+
 
 <sub>Live profile cards for public contribution history, repository statistics, and language distribution. The dashboard cards refresh automatically through GitHub Actions; the contribution city has its own daily scheduled refresh.</sub>
 
@@ -290,6 +322,9 @@ I'm keeping my path open across software development, AI engineering, DevOps, an
 ---
 
 ## 09 / Beyond the code
+
+<p align="center"><img src="./assets/visuals/section-divider.svg" width="100%" alt="" /></p>
+
 
 I value curiosity, independent thinking, and being open to perspectives different from my own. Engineering gives me room to explore, question assumptions, learn from people, and discover how ideas can become useful experiences. In 2027, I'm focused on enjoying the engineering journey, learning something new every day, and building with intention.
 
