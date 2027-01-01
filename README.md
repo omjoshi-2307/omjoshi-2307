@@ -166,11 +166,6 @@ Participated as a **Team Member** with Khushal (Team Lead) and Prachi, exploring
 **GSoC Org Finder**  
 Contributed to an existing open-source project through **Nexus Spring of Code (NSoC)**, working on selected tasks from the programme's contribution list.
 
-**What I'm building towards in 2027**
-
-- Becoming a stronger open-source contributor through consistent, meaningful contributions.
-- Improving code review, testing, documentation, and collaborative Git workflows.
-- Preparing for Google Summer of Code 2027 by learning how established projects work and how to contribute responsibly.
 
 ---
 
