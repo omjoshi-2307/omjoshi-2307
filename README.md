@@ -87,16 +87,30 @@ A water-conservation and smart irrigation planning web application.
 
 **AssetLoop**
 
-A platform concept for helping startups, SMEs, and educational institutions recover, list, rent, buy, and reuse business assets during closure, relocation, or restructuring.
+A B2B-oriented asset-utilization platform that helps organizations discover underused equipment and coordinate requests, partial fulfilment, and rental bookings.
 
-- Worked across UI/UX, frontend, backend workflows, and Supabase integration.
-- Exploring organization verification, inventory availability, and a consistent transaction lifecycle.
-- **Stack:** React · TypeScript · Supabase · PostgreSQL
-- [Repository](https://github.com/omjoshi-2307/AssetLoop) · [Live prototype](https://assetloop-platform.vercel.app/)
+- Built marketplace and listing workflows, multi-item requirements, deterministic SmartMatch, supplier-level partial fulfilment, owner decisions, requester history, and rental availability/booking flows.
+- **Recently merged:** listing management, requests and bookings, analytics/reporting, and major workspace, inventory, marketplace, and SmartMatch UI improvements.
+- **Currently open for review:** [SmartMatch integrity #11](https://github.com/omjoshi-2307/AssetLoop/pull/11) · [availability #12](https://github.com/omjoshi-2307/AssetLoop/pull/12) · [data export #13](https://github.com/omjoshi-2307/AssetLoop/pull/13) · [notifications #15](https://github.com/omjoshi-2307/AssetLoop/pull/15) · [performance #16](https://github.com/omjoshi-2307/AssetLoop/pull/16) · [accessibility #17](https://github.com/omjoshi-2307/AssetLoop/pull/17).
+- **Stack:** React 19 · TypeScript · Vite 8 · Vercel Functions · Supabase · PostgreSQL
+- **Current boundaries:** payments, refunds, delivery, and full organization verification are not implemented.
+- [Repository](https://github.com/omjoshi-2307/AssetLoop) · [Live application](https://assetloop-platform.vercel.app/)
 
 <br/>
 
-<a href="https://github.com/Khushal-93/SureD">
+<br/>
+
+**DEV — Personal AI assistant**
+
+A hybrid AI assistant exploring cloud and local model orchestration, with privacy-aware provider routing.
+
+- Implemented a FastAPI backend foundation, OpenAI and Ollama provider adapters, deterministic privacy-aware routing, an internal chat orchestrator, and regression tests.
+- **Current status:** Stage 2 — chat orchestration foundation. A public chat API, conversation persistence, memory, permissioned tools, and voice interfaces remain planned.
+- **Stack:** Python · FastAPI · OpenAI Responses API · Ollama · Pydantic · Pytest
+- [Repository](https://github.com/omjoshi-2307/Dev)
+
+
+<a href="https://github.com/omjoshi-2307/SureD">
   <picture>
     <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/projects/sured.svg" width="100%" alt="SureD — rental deposit escrow collaboration">
   </picture>
@@ -113,7 +127,7 @@ A blockchain-based rental security-deposit escrow concept built around transpare
 - Contributed to frontend development, tenant and landlord workflows, wallet integration, and transaction-status interfaces.
 - Team project led by Khushal; contributing as a team member through the 21-Day Stellar Builder Sprint.
 - **Stack:** React · TypeScript · Tailwind CSS · Stellar · Soroban · Freighter
-- [Repository](https://github.com/Khushal-93/SureD)
+- [My fork](https://github.com/omjoshi-2307/SureD) · [Original project](https://github.com/Khushal-93/SureD)
 
 ---
 
@@ -127,11 +141,11 @@ A blockchain-based rental security-deposit escrow concept built around transpare
   <img src="https://raw.githubusercontent.com/omjoshi-2307/omjoshi-2307/main/assets/badges/compact-anveshana.svg" alt="Anveshana 2026–27">
 </p>
 
-A civic issue-reporting concept focused on making public complaints easier to submit, track, and follow up.
+A civic grievance platform concept for complaint tracking, duplicate-issue clustering, and public accountability.
 
-**Role:** Team Lead
+**Role:** Team Lead · **Current repository status:** application foundation and local PostgreSQL setup are in place; Prisma integration, authentication, RBAC, and citizen/authority workflows remain in progress.
 
-[Explore repository](https://github.com/omjoshi-2307/CivicLoop)
+[Explore repository](https://github.com/omjoshi-2307/CivicLoop) · [Latest open documentation PR](https://github.com/omjoshi-2307/CivicLoop/pull/9)
 
 <br/>
 
@@ -166,6 +180,8 @@ Participated as a **Team Member** with Khushal (Team Lead) and Prachi, exploring
 **GSoC Org Finder**  
 Contributed to an existing open-source project through **Nexus Spring of Code (NSoC)**, working on selected tasks from the programme's contribution list.
 
+**Recent repository activity**  
+I also maintain and contribute to focused engineering work across [DEV](https://github.com/omjoshi-2307/Dev), [AssetLoop](https://github.com/omjoshi-2307/AssetLoop), [CivicLoop](https://github.com/omjoshi-2307/CivicLoop), and [SureD](https://github.com/omjoshi-2307/SureD).
 
 ---
 
@@ -208,7 +224,7 @@ Learning and contributing within the chapter's DevOps team, with an interest in 
 
 ---
 
-## 07 / Exploring in 2027
+## 07 / Current learning focus
 
 <sub>Areas I'm actively learning through projects, practice, and experimentation — not a claim of expertise.</sub>
 
@@ -230,7 +246,7 @@ I'm keeping my path open across software development, AI engineering, DevOps, an
 
 ## 08 / GitHub activity
 
-<sub>A snapshot of achievements, coding activity, language usage, and contribution history.</sub>
+<sub>Live profile cards for public contribution history, repository statistics, and language distribution. The dashboard cards refresh automatically through GitHub Actions; the contribution city has its own daily scheduled refresh.</sub>
 
 ### Trophies & achievements
 
