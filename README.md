@@ -164,7 +164,7 @@ A civic grievance platform concept for complaint tracking, duplicate-issue clust
 
 <br/>
 
-<a href="https://github.com/omjoshi-2307/DepthWizard"><img src="./assets/projects/depthwizard.svg" width="100%" alt="DepthWizard — RGB depth estimation and 3D terrain concept"></a>
+<img src="./assets/projects/depthwizard.svg" width="100%" alt="DepthWizard — RGB depth estimation and 3D terrain concept">
 
 **DepthWizard**
 
